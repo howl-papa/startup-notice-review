@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "startup-notice-review",
+  "version": "0.1.0",
+  "description": "근거로 검토하는 한국 정부 창업지원 공고"
+}

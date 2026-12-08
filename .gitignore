@@ -1,0 +1,5 @@
+node_modules/
+.env
+.env.*
+!.env.example
+파일럿_공고_검토_결과.md
