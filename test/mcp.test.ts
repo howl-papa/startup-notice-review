@@ -48,6 +48,8 @@ test('live public pilot reads the official correction and its PDF evidence', { s
     const report = JSON.parse(block.text);
     assert.ok(report.status !== 'unavailable');
     assert.equal(report.notice_number, '2026-207');
+    assert.match(report.workflow.skill, /name: startup-notice-review/);
+    assert.match(report.workflow.reference, /문의 초안/);
     assert.equal(report.revision.supplied_notice_number, '2026-143');
     assert.equal(report.revision.status, 'later_revision_selected');
     assert.match(report.supplied_page_excerpt, /1357/);
